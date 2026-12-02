@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Namrata Gholave | Front-End Developer, moving into Java Full Stack</title>
+  <meta name="description" content="Portfolio of Namrata Gholave: nearly 5 years of Angular, TypeScript and responsive web development, now building Java full stack skills.">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (!t) t = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css?v=3" rel="stylesheet">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="90" tabindex="0">
+
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top site-nav">
+    <div class="container">
+      <a class="navbar-brand" href="#home">Namrata Gholave</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navLinks"
+              aria-controls="navLinks" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navLinks">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item ms-lg-2"><a class="btn btn-glow btn-sm" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-1 mt-2 mt-lg-0"><button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to light theme" title="Switch theme">
+            <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M2 12h2.5M19.5 12H22M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          </button></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <span class="orb orb-1" aria-hidden="true"></span>
+      <span class="orb orb-2" aria-hidden="true"></span>
+      <span class="orb orb-3" aria-hidden="true"></span>
+      <div class="container text-center position-relative">
+        <p class="hero-kicker">Namrata Gholave &middot; Pune</p>
+        <h1 class="hero-title">
+          <span>It's all about</span>
+          <span class="grad">the interface</span>
+        </h1>
+        <p class="hero-lead">Nearly 5 years of building responsive web apps with Angular, TypeScript and Bootstrap. Now growing into Java full stack.</p>
+        <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
+          <a href="#projects" class="btn btn-glow btn-lg">See my work</a>
+          <a href="#contact" class="btn btn-ghost btn-lg">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="big-heading text-center"><span>Where code</span><span class="grad">meets craft</span></h2>
+        <div class="row justify-content-center mt-5">
+          <div class="col-lg-8 about-text">
+            <p>I turn designs and business requirements into clean, responsive web applications. My daily toolkit is Angular, TypeScript, JavaScript, HTML5, CSS3 and Bootstrap, with REST API integration, reusable components, debugging and code reviews.</p>
+            <p>At Cyberium Infotech I worked in a team of 15+ and mentored 3+ junior developers. At Ethiqual Global I managed 12+ university websites and coordinated external vendors from delivery to handover.</p>
+            <p>Since October 2025 I've been on a career break for family responsibilities, using the time to learn Java full stack: Core Java, JDBC, Servlets, Hibernate, Spring MVC and Spring Boot, plus React.js.</p>
+          </div>
+        </div>
+        <div class="row g-4 mt-4 stats text-center">
+          <div class="col-6 col-md-3"><strong>5 yrs</strong><span>in web development</span></div>
+          <div class="col-6 col-md-3"><strong>12+</strong><span>websites maintained</span></div>
+          <div class="col-6 col-md-3"><strong>15+</strong><span>team size</span></div>
+          <div class="col-6 col-md-3"><strong>3+</strong><span>juniors mentored</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="big-heading text-center"><span>Cutting-edge</span><span class="grad">skills</span></h2>
+        <div class="row g-4 mt-4">
+          <div class="col-lg-4">
+            <div class="portal-card portal-pink">
+              <h3>Front end</h3>
+              <ul class="chips">
+                <li>Angular 11/13</li><li>Angular Material</li><li>TypeScript</li><li>JavaScript</li><li>HTML5</li><li>CSS3</li>
+                <li>Bootstrap 4/5</li><li>jQuery</li><li>Three.js</li><li>Responsive design</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="portal-card portal-blue">
+              <h3>Java (hands-on project)</h3>
+              <ul class="chips">
+                <li>Core Java</li><li>OOP</li><li>Inheritance</li><li>Polymorphism</li><li>Encapsulation</li><li>Abstraction</li><li>Maven</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="portal-card portal-orange">
+              <h3>Currently learning</h3>
+              <ul class="chips">
+                <li>JDBC</li><li>Servlets</li><li>Hibernate</li><li>Spring MVC</li><li>Spring Boot</li><li>React.js</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="row g-4 mt-1">
+          <div class="col-md-6"><div class="mini-card"><h3>Data and CMS</h3>
+            <ul class="chips"><li>MySQL</li><li>SQL</li><li>WordPress</li></ul></div></div>
+          <div class="col-md-6"><div class="mini-card"><h3>Tools</h3>
+            <ul class="chips"><li>Git</li><li>GitHub</li><li>Bitbucket</li><li>Eclipse</li><li>VS Code</li><li>JIRA</li><li>Zoho Sprint</li></ul></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <div class="container">
+        <h2 class="big-heading text-center"><span>Expansive</span><span class="grad">experience</span></h2>
+        <ol class="timeline mt-5">
+          <li>
+            <span class="when">Oct 2025 – Present</span>
+            <h3>Career break</h3>
+            <p class="where">Family responsibilities</p>
+            <ul><li>Upskilling in Java full stack development through structured learning and hands-on projects.</li></ul>
+          </li>
+          <li>
+            <span class="when">Jan 2024 – Oct 2025</span>
+            <h3>Executive Web Developer</h3>
+            <p class="where">Ethiqual Global Pvt Ltd, Pune</p>
+            <ul>
+              <li>Managed and maintained 12+ websites for MIT World Peace University (MIT-WPU) using WordPress, HTML5, CSS3 and JavaScript.</li>
+              <li>Coordinated with external vendors on development, delivery, handover and ongoing maintenance.</li>
+              <li>Tested vendor-delivered websites for functionality, content accuracy and layout before launch.</li>
+              <li>Gathered requirements from clients and stakeholders, and tracked updates, fixes and handovers to completion.</li>
+            </ul>
+          </li>
+          <li>
+            <span class="when">Apr 2022 – Nov 2023</span>
+            <h3>Web Developer</h3>
+            <p class="where">Cyberium Infotech Pvt Ltd, Pune</p>
+            <ul>
+              <li>Built UI features for a 3D event management application using Angular 11, Angular Material, TypeScript, Bootstrap 5 and Three.js.</li>
+              <li>Created reusable components and integrated them with REST APIs.</li>
+              <li>Created responsive interfaces that perform consistently across devices.</li>
+              <li>Took part in code reviews and managed source code with Git and Bitbucket.</li>
+              <li>Worked with UX/UI designers and business analysts; tracked tasks in JIRA and Zoho Sprint.</li>
+              <li>Worked in a team of 15+ members and mentored 3+ junior developers.</li>
+            </ul>
+          </li>
+          <li>
+            <span class="when">Jan 2020 – Feb 2021</span>
+            <h3>Web Designer</h3>
+            <p class="where">Sepadu Tech Pvt Ltd, Pune</p>
+            <ul>
+              <li>Designed and developed responsive websites using HTML, CSS, Bootstrap 4 and JavaScript, including static sites for Sepadu Tech and Chandan Specialty.</li>
+              <li>Created page layouts, navigation components and CSS3 and Bootstrap animations.</li>
+              <li>Worked with business analysts to implement UI designs from business requirements.</li>
+            </ul>
+          </li>
+          <li>
+            <span class="when">Jul 2019 – Dec 2019</span>
+            <h3>Trainee Web Developer</h3>
+            <p class="where">Design For You, Pune</p>
+            <ul>
+              <li>Built responsive website interfaces and UI components using HTML, CSS, Bootstrap and JavaScript.</li>
+              <li>Assisted with debugging, UI improvements and code cleanup.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="big-heading text-center"><span>Iconic</span><span class="grad">projects</span></h2>
+        <div class="row g-4 mt-4">
+          <div class="col-lg-6">
+            <article class="project p-pink">
+              <h3>NinjaFair</h3>
+              <p class="project-type">3D event management platform, Cyberium Infotech</p>
+              <ul>
+                <li>Responsive layouts, Angular routing, reactive forms and application services.</li>
+                <li>UI components integrated with REST APIs to display and manage data.</li>
+                <li>Interactive 3D event experiences built with Three.js.</li>
+                <li>Responsive testing, debugging, UI refinements and deployment support.</li>
+              </ul>
+              <ul class="chips"><li>Angular 11</li><li>Angular Material</li><li>TypeScript</li><li>Three.js</li><li>MySQL</li></ul>
+            </article>
+          </div>
+          <div class="col-lg-6">
+            <article class="project p-blue">
+              <h3>DigiNotary</h3>
+              <p class="project-type">Online notarization platform</p>
+              <ul>
+                <li>Developed and enhanced UI layouts for the platform.</li>
+                <li>Tested responsiveness across screen sizes and fixed formatting issues.</li>
+                <li>Improved UI code and added SEO-related UI enhancements.</li>
+              </ul>
+              <ul class="chips"><li>Angular</li><li>JavaScript</li><li>HTML5</li><li>CSS3</li></ul>
+              <a class="project-link" href="https://diginotary.com" target="_blank" rel="noopener">Visit diginotary.com</a>
+            </article>
+          </div>
+          <div class="col-lg-6">
+            <article class="project p-orange">
+              <h3>HelloDr</h3>
+              <p class="project-type">Healthcare web platform</p>
+              <ul>
+                <li>Developed new UI screens and enhanced existing interfaces.</li>
+                <li>Created and refined page layouts, components and styling.</li>
+                <li>Resolved UI defects to improve consistency across devices.</li>
+              </ul>
+              <ul class="chips"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+              <a class="project-link" href="https://hellodr.com" target="_blank" rel="noopener">Visit hellodr.com</a>
+            </article>
+          </div>
+          <div class="col-lg-6">
+            <article class="project p-mix">
+              <h3>Employee Management System</h3>
+              <p class="project-type">Personal project, in progress</p>
+              <ul>
+                <li>A Java application to practise backend development.</li>
+                <li>Applies OOP principles with repository and validation components.</li>
+                <li>Responsibilities separated across components for easier maintenance.</li>
+              </ul>
+              <ul class="chips"><li>Core Java</li><li>Maven</li><li>Git</li><li>GitHub</li></ul>
+              <a class="project-link" href="https://github.com/namrata217/employee-management-system" target="_blank" rel="noopener">View on GitHub</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section">
+      <div class="container text-center">
+        <h2 class="big-heading"><span>Education</span></h2>
+        <div class="mini-card mx-auto mt-4 edu">
+          <h3>Bachelor of Engineering (B.E.), Computer Science and Engineering</h3>
+          <p class="mb-1">Dr. D. Y. Patil College of Engineering and Technology, Kolhapur</p>
+          <p class="mb-0 muted">2015 – 2019 &middot; Score: 69.40%</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing statement + Contact -->
+    <section id="contact" class="section closing">
+      <span class="orb orb-4" aria-hidden="true"></span>
+      <div class="container position-relative">
+        <p class="closing-statement text-center">
+          I will never stop building.<br>I will never stop learning.<br>
+          <span class="grad">I will never stop shipping.</span>
+        </p>
+        <div class="row g-5 mt-4">
+          <div class="col-lg-5">
+            <h2 class="h2 fw-bold">Let's talk</h2>
+            <p class="muted">I'm open to front-end and Java full stack roles. Email is the quickest way to reach me.</p>
+            <ul class="contact-list">
+              <li><a href="mailto:namratakhade27@gmail.com">namratakhade27@gmail.com</a>
+                  <button type="button" class="btn btn-sm btn-ghost ms-2" id="copyEmail">Copy</button></li>
+              <li><a href="https://www.linkedin.com/in/namrata-khade" target="_blank" rel="noopener">linkedin.com/in/namrata-khade</a></li>
+              <li><a href="https://github.com/namrata217" target="_blank" rel="noopener">github.com/namrata217</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-7">
+            <form id="contactForm" novalidate>
+              <div class="mb-3">
+                <label for="name" class="form-label">Your name</label>
+                <input type="text" class="form-control" id="name" required>
+                <div class="invalid-feedback">Enter your name.</div>
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Your email</label>
+                <input type="email" class="form-control" id="email" required>
+                <div class="invalid-feedback">Enter a valid email address.</div>
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea class="form-control" id="message" rows="4" required></textarea>
+                <div class="invalid-feedback">Write a short message.</div>
+              </div>
+              <button type="submit" class="btn btn-glow btn-lg">Send message</button>
+              <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-wrap justify-content-between gap-2">
+      <span>&copy; <span id="year"></span> Namrata Gholave</span>
+      <span><a href="https://www.linkedin.com/in/namrata-khade" target="_blank" rel="noopener">LinkedIn</a> &middot; <a href="https://github.com/namrata217" target="_blank" rel="noopener">GitHub</a> &middot; <a href="#home">Back to top</a></span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js?v=3"></script>
+</body>
+</html>
